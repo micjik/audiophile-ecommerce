@@ -17,6 +17,7 @@
 ## Overview
 
 ### The challenge
+* I had issues with getting the image files from the asset folder and I have to read about relative  path
 
 Users should be able to:
 

@@ -52,4 +52,43 @@ span{
 
 .feature_center {
     margin-inline: 5%;
+    background-image: url("../../assets/home/tablet/image-speaker-zx7.jpg");
+    background-size: cover;
+    background-position: bottom;
+    height: 300px;
+    border-radius: 5px;
+    position:relative
+}
+.feature_text{
+    position:absolute;
+    top:20%;
+    left: 10%;
+}
+.feature_text h2{
+    padding-bottom: 20px;
+}
+.btn_2 button, .btn_3 button{
+    background-color: #000;
+    color:#fff;
+    padding:10px 20px;
+    border: none;
+    border-radius: 2px;
+}
+.feature_bottom{
+    margin-inline: 5%;
+    display:flex;
+    gap:20px;
+}
+.feature_bottom_title{
+    background-color: #e4e2e2;
+    width:100%;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    border-radius: 5px;
+}
+.feature_bottom_title h2{
+    text-transform: uppercase;
 }

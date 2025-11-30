@@ -1,0 +1,26 @@
+.about_container{
+    padding-top: 3rem;
+    margin-inline: 5%;
+    display: flex;
+    gap:4rem;
+}
+.about_left{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.about_left h2{
+    text-transform: uppercase;
+    font-size: 40px;
+    width:450px;
+}
+.about_left h2 span{
+    display:inline;
+    color: #D87D4A;
+}
+.about_left p{
+    padding-top: 20px;
+    font-size: 13px;
+    font-weight: 100;
+}
+ 

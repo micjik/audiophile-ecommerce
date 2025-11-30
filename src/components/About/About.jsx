@@ -1,12 +1,13 @@
 import React from 'react'
-import image2 from"../../assets/image-2.png"
+import image2 from"../../assets/image2.png"
+import './About.css'
 
 const About = () => {
   return (
     <>
       <div className="about_container">
         <div className="about_left">
-            <h2>Bringing you the best audio gear</h2>
+            <h2>Bringing you the <span>best</span> audio gear</h2>
             
             <p>Located at the heart of New York City, 
               Audiophile is the premier store for high end headphones,

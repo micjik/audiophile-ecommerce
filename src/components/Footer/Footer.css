@@ -1,0 +1,33 @@
+.footer_container{
+    margin-top: 4rem;
+    background-color: #101010;
+    color:#ffffff;
+}
+.main_footer{
+    display:flex;
+    justify-content: space-around;
+    padding: 5rem 5%;
+}
+.footer_text p{
+   font-size: 12px;
+   font-weight: 100;
+   width: 50%;
+   color:#979797;
+   padding-top: 2rem;
+}
+.footer_right{
+    display:flex;
+    flex-direction: column;
+    gap: 4rem;
+}
+.socials{
+    align-self: self-end;
+    display:flex;
+    gap:10px;
+}
+.copyright p{
+    margin-left: 5%;
+    padding-bottom: 2rem;
+    font-size: 14px;
+    color:#979797;
+}

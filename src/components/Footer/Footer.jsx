@@ -1,8 +1,10 @@
 import React from 'react'
 import logo from "../../assets/shared/desktop/logo.svg"
-import twitter from "../../assets/shared/desktop/icon-twiiter.svg";
+import twitter from "../../assets/shared/desktop/icon-twitter.svg";
 import instagram from "../../assets/shared/desktop/icon-instagram.svg"
 import facebook  from "../../assets/shared/desktop/icon-facebook.svg"
+import { NavLink } from 'react-router-dom';
+import './Footer.css'
 
 import './Footer.css'
 
@@ -52,7 +54,9 @@ const Footer = () => {
 
       </div>
       </div>
+      <div className="copyright">
       <p>copyright 2021. all right reserved</p>
+      </div>
       
     </div>
   )
