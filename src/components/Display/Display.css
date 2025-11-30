@@ -1,0 +1,33 @@
+.display_container{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 2rem;
+    margin-top: 5rem;
+    margin-inline: 10%;
+}
+.display_item{
+    display:flex;
+    flex-direction: column;
+    gap: 20px;
+    width:350px;
+    height: 284px;
+    background-color: #e4e2e2;
+    position:relative
+}
+
+.display_item .display_img,
+.display_item .shop,
+.display_item h5
+{
+    text-align: center;
+}
+.display_item .shop{
+    display:flex;
+    justify-content: center;
+    gap:10px;
+}
+.display_item .active{
+    color: #D87D4A;
+}
+
+
